@@ -1,0 +1,22 @@
+{
+  "wheel_id": 91,
+  "slug": "sydneyconveyancers-101",
+  "project": "property-settlement-sydney-comparison-s-101",
+  "parent_t1_ref": "sydneyconveyancers-001",
+  "node_role": "feeder",
+  "money_target": "sydneyconveyancers.net.au",
+  "primary_kw": "property settlement sydney comparison",
+  "intended_url": "https://property-settlement-sydney-comparison-s-101.vercel.app/",
+  "links": [
+    {
+      "target_url": "https://aumedia.neocities.org/property-settlement-sydney-s-150/index.html",
+      "anchor": "property settlement sydney",
+      "rel": "follow"
+    },
+    {
+      "target_url": "https://aumedia.neocities.org/property-settlement-sydney-s-150/index.html",
+      "anchor": "property settlement sydney",
+      "rel": "follow"
+    }
+  ]
+}
